@@ -7,6 +7,7 @@
   <title>ZaraCloud | Catalogue</title>
 
   <meta name="description" content="Browse our available styles and sizes. COD available and islandwide delivery.">
+
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ZaraCloud">
   <meta property="og:title" content="ZARACLOUD.CO | Catalogue">
@@ -15,13 +16,15 @@
   <meta property="og:image" content="https://zaracloudlk.github.io/catalogue/preview-v2.png">
   <meta property="og:image:secure_url" content="https://zaracloudlk.github.io/catalogue/preview-v2.png">
   <meta property="og:image:type" content="image/png">
-  <meta property="og:image:alt" content="ZARACLOUD.CO">
+  <meta property="og:image:alt" content="ZARA CLOUD">
+
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="ZARACLOUD.CO | Catalogue">
   <meta name="twitter:description" content="Check out our available styles and sizes.">
   <meta name="twitter:image" content="https://zaracloudlk.github.io/catalogue/preview-v2.png">
 
   <style>
+
     :root{
       --lavender:#eee5f6;
       --purple:#765391;
@@ -29,7 +32,9 @@
       --muted:#9d92a4;
     }
 
-    *{box-sizing:border-box}
+    *{
+      box-sizing:border-box;
+    }
 
     body{
       margin:0;
@@ -80,34 +85,6 @@
       font-size:24px;
       margin:12px 0 22px;
       color:#4e3d5b;
-    }
-
-    .sale-heading{
-      background:#eee5f6;
-      text-align:center;
-      padding:25px 10px;
-      margin-bottom:21px;
-    }
-
-    .sale-heading h2{
-      margin:0;
-      font-size:23px;
-      color:#624878;
-    }
-
-    .sale-heading p{
-      font-size:10px;
-      color:#866e99;
-      letter-spacing:1px;
-      margin:8px 0 0;
-    }
-
-    .black-friday-banner{
-      display:block;
-      width:100%;
-      max-width:440px;
-      height:auto;
-      margin:auto;
     }
 
     .underline{
@@ -257,15 +234,35 @@
     }
 
     @media(min-width:600px){
-      .wrap{padding:0 28px}
-      .grid{gap:30px 22px}
-      .name{font-size:15px}
-      .price strong{font-size:16px}
-      .size{font-size:11px}
-      .brand{padding-top:42px}
+
+      .wrap{
+        padding:0 28px;
+      }
+
+      .grid{
+        gap:30px 22px;
+      }
+
+      .name{
+        font-size:15px;
+      }
+
+      .price strong{
+        font-size:16px;
+      }
+
+      .size{
+        font-size:11px;
+      }
+
+      .brand{
+        padding-top:42px;
+      }
+
     }
 
     @media print{
+
       @page{
         size:110mm 1800mm;
         margin:0;
@@ -301,8 +298,11 @@
       .brand{
         padding-top:34px !important;
       }
+
     }
+
   </style>
+
 </head>
 
 <body>
@@ -310,236 +310,217 @@
   <main class="wrap">
 
     <header class="brand">
-      <div class="brand-name" id="brandName">ZARACLOUD.CO</div>
-      <p>COD AVAILABLE · ISLANDWIDE DELIVERY · LIMITED STOCK</p>
-    </header>
 
-    <div id="promotion"></div>
+      <div class="brand-name">
+        ZARACLOUD.CO
+      </div>
+
+      <p>
+        COD AVAILABLE · ISLANDWIDE DELIVERY · LIMITED STOCK
+      </p>
+
+    </header>
 
     <div id="catalogue"></div>
 
     <footer>
+
       <h3>ZARA CLOUD</h3>
-      <p>To order, send us a screenshot or product name.</p>
-      <a href="https://www.instagram.com/zaracloud.co/" target="_blank" rel="noopener">Instagram @zaracloud.co</a>
-      <a href="https://wa.me/94763908909" target="_blank" rel="noopener">WhatsApp - 0763908909</a>
+
+      <p>
+        To order, send us a screenshot or product name.
+      </p>
+
+      <a href="https://www.instagram.com/zaracloud.co/"
+         target="_blank"
+         rel="noopener">
+        Instagram @zaracloud.co
+      </a>
+
+      <a href="https://wa.me/94763908909"
+         target="_blank"
+         rel="noopener">
+        WhatsApp - 0763908909
+      </a>
+
     </footer>
 
   </main>
 
   <script>
 
-    // BLACK FRIDAY MODE
-    // Change to false after November 29th
-    // to restore previous clearance prices
-    // and individual free delivery labels.
+    // UPDATED: NOVEMBER 30, 2026
+    // Black Friday sale ended.
+    // Previous clearance prices restored.
+    // Individual free delivery labels restored.
+    // Rosewood Basic added to free delivery.
+    // Green V Short remains hidden.
 
-    const blackFriday = true;
-
-    const specialPrices = {
-      'Light Green V Short':1500,
-      'Light Green Basic':1500
-    };
-
-    // Temporarily hidden products.
-    // All product details and photos are preserved.
-
-    const hiddenProducts = [
-      'White Basic',
-      'Blue Short Dress',
-      'Blue V Long',
-      'Light Blue Wrap',
-      'White V Short'
-    ];
-
-    // Each item:
+    // Item format:
     // [name, price, sizes, free delivery, original price]
 
     const collections = [
 
       // BASICS
 
-      {title:'Basics',items:[
+      {
+        title:'Basics',
+        items:[
 
-        ['Black Basic',1750,'S,M,L'],
+          ['Black Basic',1750,'S,L'],
 
-        ['Red Basic',1750,'S,M'],
+          ['Red Basic',1750,'S,M'],
 
-        ['White Basic',1750,'XS,S,M,L'],
+          ['White Basic',1750,'XS,S,M,L'],
 
-        ['Light Green Basic',1500,'XS,S,M,L',true,1750],
+          ['Light Green Basic',1500,'XS,S,M,L',true,1750],
 
-        ['Mint Basic',1750,'XS,S,M'],
+          ['Mint Basic',1750,'XS,S'],
 
-        ['Dark Green Basic',1750,'XS,S,M'],
+          ['Dark Green Basic',1750,'M'],
 
-        ['Dark Blue Basic',1750,'XS,S,M'],
+          ['Dark Blue Basic',1750,'XS,S'],
 
-        ['Sky Blue Basic',1750,'M,L'],
+          ['Sky Blue Basic',1750,'L'],
 
-        ['Light Blue Basic',1750,'XS,S,M'],
+          ['Light Blue Basic',1750,'S,M'],
 
-        ['Yellow Basic',1750,'XS,S,M'],
+          ['Yellow Basic',1750,'M'],
 
-        ['Pink Basic',1750,'XS,S,M'],
+          ['Pink Basic',1750,'M'],
 
-        ['Brown Basic',1750,'XS,S,M,L'],
+          ['Brown Basic',1750,'XS,S,M,L'],
 
-        ['Rosewood Basic',1750,'S,M']
+          ['Rosewood Basic',1750,'S',true]
 
-      ]},
+        ]
+      },
 
       // OTHER TOPS
 
-      {title:'Other Tops',items:[
+      {
+        title:'Other Tops',
+        items:[
 
-        ['Cherry Top',2350,'XS,M,L',true],
+          ['Cherry Top',2350,'XS,M,L',true],
 
-        ['Girly Top',2000,'XS,S,M,L'],
+          ['Girly Top',2000,'XS,S,M,L'],
 
-        ['Light Green V Short',1500,'M',true,2000],
+          ['Blue V Short',1750,'L',false,2000],
 
-        ['Blue V Short',1750,'L',false,2000],
+          ['White V Short',1750,'S,M',false,2000],
 
-        ['White V Short',1750,'S,M',false,2000],
+          ['White V Long',1950,'XS,L',false,2150],
 
-        ['White V Long',1950,'XS',false,2150],
+          ['Blue V Long',2150,'XS'],
 
-        ['Blue V Long',2150,'XS,S,L'],
+          ['Two Way Top',1650,'L',false,1950],
 
-        ['Two Way Top',1650,'L',false,1950],
+          ['Dotted Top',1650,'XS,S,M',false,1850],
 
-        ['Dotted Top',1650,'XS,S,M',false,1850],
+          ['Brown Shoulder Top',1650,'S,M,L',false,1850],
 
-        ['Brown Shoulder Top',1650,'S,M,L',false,1850],
+          ['Black Shoulder Top',null,'S'],
 
-        ['Dark Blue Wrap',2450,'XS'],
+          ['Lace Top',2550,'XS,M'],
 
-        ['Light Blue Wrap',2450,'XS'],
+          ['Tie Halter',2450,'XS,S,M,L'],
 
-        ['Lace Top',2550,'XS,S,M,L'],
+          ['Bodysuit',2550,'XS,S,M,L'],
 
-        ['Tie Halter',2450,'XS,S,M,L'],
+          ['White Tie Shirt',null,'XS'],
 
-        ['Bodysuit',2550,'XS,S,M,L']
+          ['Maza Shirt',null,'XS,M']
 
-      ]},
+        ]
+      },
 
       // DRESSES
+      // All available sizes retained.
 
-      {title:'Dresses',items:[
+      {
+        title:'Dresses',
+        items:[
 
-        ['Burgundy Long Dress',2650,'XS,S,M',true],
+          ['Burgundy Long Dress',2650,'XS,S,M',true],
 
-        ['Black Long Dress',2650,'S,M,L',true],
+          ['Black Long Dress',2650,'S,M,L',true],
 
-        ['Brown Short Dress',2500,'XS,S,M,L',true,2580],
+          ['Brown Short Dress',2500,'XS,S,M,L',true,2580],
 
-        ['Black Short Dress',2500,'XS,S',true,2580],
+          ['Black Short Dress',2500,'XS,S',true,2580],
 
-        ['Blue Short Dress',2500,'XS,S',true,2580]
+          ['Blue Short Dress',2500,'XS,S',true,2580]
 
-      ]},
+        ]
+      },
 
       // ONE SHOULDER TEES
 
-      {title:'One Shoulder Tees',items:[
+      {
+        title:'One Shoulder Tees',
+        items:[
 
-        ['Shell Tee',2850,'Free Size'],
+          ['Shell Tee',2850,'Free Size'],
 
-        ['London Tee',2850,'Free Size'],
+          ['Margarita Tee',2850,'Free Size'],
 
-        ['Margarita Tee',2850,'Free Size'],
+          ['Black London Tee',2850,'Free Size']
 
-        ['Black London Tee',2850,'Free Size']
-
-      ]},
+        ]
+      },
 
       // PANTS
+      // All available sizes retained.
 
-      {title:'Pants',items:[
+      {
+        title:'Pants',
+        items:[
 
-        ['Black Linen Pant',2750,'Free Size'],
+          ['Black Linen Pant',2750,'Free Size'],
 
-        ['White Linen Pant',2750,'Free Size'],
+          ['White Linen Pant',2750,'Free Size'],
 
-        ['White Crush Pant',2500,'M',true],
+          ['White Crush Pant',2500,'M',true],
 
-        ['Brown Crush Pant',2500,'S,M',true]
+          ['Brown Crush Pant',2500,'S,M',true]
 
-      ]}
+        ]
+      }
 
     ];
 
-    // BLACK FRIDAY BANNER
+    // Hidden products:
+    // Light Green V Short
+    // Dark Blue Wrap
+    // Light Blue Wrap
+    // London Tee (White London Tee)
+    // Black Crush Pant
 
-    const blackFridayBanner=`
+    const imageIcon =
+      '<svg viewBox="0 0 24 24" aria-hidden="true">' +
+      '<rect x="3" y="3" width="18" height="18" rx="2"/>' +
+      '<circle cx="8.5" cy="8.5" r="1.5"/>' +
+      '<path d="m3 17 5-5 4 4 3-3 6 6"/>' +
+      '</svg>';
 
-      <div class="sale-heading">
+    const truckIcon =
+      '<svg viewBox="0 0 24 24" aria-hidden="true">' +
+      '<path d="M3 6h11v11H3zM14 10h4l3 4v3h-7z"/>' +
+      '<circle cx="7.5" cy="18" r="2"/>' +
+      '<circle cx="17.5" cy="18" r="2"/>' +
+      '</svg>';
 
-        <svg class="black-friday-banner"
-             viewBox="0 0 340 145"
-             role="img"
-             aria-label="Black Friday Sale. Buy any 2 items and get free delivery. Valid on 27th, 28th and 29th only.">
-
-          <text x="170" y="20"
-                text-anchor="middle"
-                font-family="Arial,sans-serif"
-                font-size="15"
-                font-weight="600"
-                letter-spacing="3"
-                fill="#765391">BLACK FRIDAY SALE</text>
-
-          <text x="170" y="59"
-                text-anchor="middle"
-                font-family="Arial,sans-serif"
-                font-size="29"
-                font-weight="800"
-                letter-spacing="-0.8"
-                fill="#503360">BUY ANY 2 ITEMS</text>
-
-          <text x="170" y="81"
-                text-anchor="middle"
-                font-family="Arial,sans-serif"
-                font-size="15"
-                font-weight="600"
-                fill="#503360">&amp; GET</text>
-
-          <text x="170" y="115"
-                text-anchor="middle"
-                font-family="Arial,sans-serif"
-                font-size="35"
-                font-weight="900"
-                letter-spacing="-1.2"
-                fill="#503360">FREE DELIVERY</text>
-
-          <text x="170" y="140"
-                text-anchor="middle"
-                font-family="Arial,sans-serif"
-                font-size="11"
-                fill="#765391">Valid on 27th, 28th &amp; 29th only</text>
-
-        </svg>
-
-      </div>
-
-    `;
-
-    if(blackFriday){
-      document.getElementById('promotion').innerHTML=blackFridayBanner;
-    }
-
-    const imageIcon='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m3 17 5-5 4 4 3-3 6 6"/></svg>';
-
-    const truckIcon='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v11H3zM14 10h4l3 4v3h-7z"/><circle cx="7.5" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/></svg>';
-
-    const slug=name=>name.toLowerCase()
+    const slug = name => name.toLowerCase()
       .replace(/[^a-z0-9]+/g,'-')
       .replace(/^-|-$/g,'');
 
-    const money=n=>'Rs. '+n.toLocaleString('en-US');
+    const money = n =>
+      n === null
+        ? 'DM for price'
+        : 'Rs. ' + n.toLocaleString('en-US');
 
-    const safe=s=>String(s).replace(/[&<>"']/g,c=>({
+    const safe = s => String(s).replace(/[&<>"']/g,c=>({
       '&':'&amp;',
       '<':'&lt;',
       '>':'&gt;',
@@ -547,94 +528,92 @@
       "'":'&#39;'
     }[c]));
 
-    const root=document.getElementById('catalogue');
+    const root = document.getElementById('catalogue');
 
-    collections.forEach(collection=>{
+    collections.forEach(collection => {
 
-      const visibleItems=collection.items.filter(
-        item=>!hiddenProducts.includes(item[0])
+      if(collection.items.length === 0) return;
+
+      const section = document.createElement('section');
+
+      section.innerHTML =
+        '<h2>' + safe(collection.title) + '</h2>' +
+        '<div class="underline"></div>' +
+        '<div class="grid"></div>';
+
+      const grid = section.querySelector('.grid');
+
+      collection.items.forEach(
+        ([name,price,sizes,free=false,original]) => {
+
+          const product = document.createElement('article');
+
+          product.className = 'product';
+
+          const photoName = slug(name) + '.jpg';
+
+          const showOldPrice =
+            price !== null &&
+            original &&
+            original > price;
+
+          product.innerHTML = `
+
+            <div class="photo">
+              ${imageIcon}
+              <span>Product photo</span>
+            </div>
+
+            <div class="name">
+              ${safe(name)}
+            </div>
+
+            <div class="price">
+
+              ${showOldPrice
+                ? `<span class="old">${money(original)}</span>`
+                : ''}
+
+              <strong class="${showOldPrice ? 'sale-price' : ''}">
+                ${money(price)}
+              </strong>
+
+            </div>
+
+            <div class="sizes">
+
+              ${sizes.split(',').map(size =>
+                `<span class="size">${safe(size)}</span>`
+              ).join('')}
+
+            </div>
+
+            ${free
+              ? `<div class="delivery">${truckIcon} FREE DELIVERY</div>`
+              : ''}
+
+          `;
+
+          const img = new Image();
+
+          img.alt = name;
+
+          img.loading = 'eager';
+
+          img.onload = () => {
+
+            const box = product.querySelector('.photo');
+
+            box.replaceChildren(img);
+
+          };
+
+          img.src = 'images/' + photoName;
+
+          grid.appendChild(product);
+
+        }
       );
-
-      if(visibleItems.length===0)return;
-
-      const section=document.createElement('section');
-
-      const heading=
-        '<h2>'+safe(collection.title)+'</h2>'+
-        '<div class="underline"></div>';
-
-      section.innerHTML=heading+'<div class="grid"></div>';
-
-      const grid=section.querySelector('.grid');
-
-      visibleItems.forEach(([name,price,sizes,free=false,original])=>{
-
-        const product=document.createElement('article');
-
-        product.className='product';
-
-        const photoName=slug(name)+'.jpg';
-
-        const displayPrice=blackFriday
-          ?(specialPrices[name]??original??price)
-          :price;
-
-        const showOldPrice=
-          !blackFriday&&original&&original>price;
-
-        const showFreeDelivery=
-          !blackFriday&&free;
-
-        product.innerHTML=`
-
-          <div class="photo">
-            ${imageIcon}
-            <span>Product photo</span>
-          </div>
-
-          <div class="name">${safe(name)}</div>
-
-          <div class="price">
-
-            ${showOldPrice
-              ?`<span class="old">${money(original)}</span>`
-              :''}
-
-            <strong class="${showOldPrice?'sale-price':''}">
-              ${money(displayPrice)}
-            </strong>
-
-          </div>
-
-          <div class="sizes">
-
-            ${sizes.split(',').map(size=>
-              `<span class="size">${safe(size)}</span>`
-            ).join('')}
-
-          </div>
-
-          ${showFreeDelivery
-            ?`<div class="delivery">${truckIcon} FREE DELIVERY</div>`
-            :''}
-
-        `;
-
-        const img=new Image();
-
-        img.alt=name;
-        img.loading='eager';
-
-        img.onload=()=>{
-          const box=product.querySelector('.photo');
-          box.replaceChildren(img);
-        };
-
-        img.src='images/'+photoName;
-
-        grid.appendChild(product);
-
-      });
 
       root.appendChild(section);
 
