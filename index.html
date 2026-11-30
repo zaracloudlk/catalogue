@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
+
   <title>ZaraCloud | Catalogue</title>
 
   <meta name="description" content="Browse our available styles and sizes. COD available and islandwide delivery.">
@@ -353,15 +354,15 @@
     // Black Friday sale ended.
     // Previous clearance prices restored.
     // Individual free delivery labels restored.
-    // Rosewood Basic added to free delivery.
-    // Green V Short remains hidden.
+    // Latest low-stock products hidden.
+    // Total visible designs: 33.
 
     // Item format:
     // [name, price, sizes, free delivery, original price]
 
     const collections = [
 
-      // BASICS
+      // BASICS - 12 DESIGNS
 
       {
         title:'Basics',
@@ -385,8 +386,6 @@
 
           ['Light Blue Basic',1750,'S,M'],
 
-          ['Yellow Basic',1750,'M'],
-
           ['Pink Basic',1750,'M'],
 
           ['Brown Basic',1750,'XS,S,M,L'],
@@ -396,7 +395,7 @@
         ]
       },
 
-      // OTHER TOPS
+      // OTHER TOPS - 11 DESIGNS
 
       {
         title:'Other Tops',
@@ -412,31 +411,22 @@
 
           ['White V Long',1950,'XS,L',false,2150],
 
-          ['Blue V Long',2150,'XS'],
-
           ['Two Way Top',1650,'L',false,1950],
 
           ['Dotted Top',1650,'XS,S,M',false,1850],
 
           ['Brown Shoulder Top',1650,'S,M,L',false,1850],
 
-          ['Black Shoulder Top',null,'S'],
-
           ['Lace Top',2550,'XS,M'],
 
           ['Tie Halter',2450,'XS,S,M,L'],
 
-          ['Bodysuit',2550,'XS,S,M,L'],
-
-          ['White Tie Shirt',null,'XS'],
-
-          ['Maza Shirt',null,'XS,M']
+          ['Bodysuit',2550,'XS,S,M,L']
 
         ]
       },
 
-      // DRESSES
-      // All available sizes retained.
+      // DRESSES - 4 DESIGNS
 
       {
         title:'Dresses',
@@ -448,20 +438,16 @@
 
           ['Brown Short Dress',2500,'XS,S,M,L',true,2580],
 
-          ['Black Short Dress',2500,'XS,S',true,2580],
-
-          ['Blue Short Dress',2500,'XS,S',true,2580]
+          ['Black Short Dress',2500,'XS,S',true,2580]
 
         ]
       },
 
-      // ONE SHOULDER TEES
+      // ONE SHOULDER TEES - 2 DESIGNS
 
       {
         title:'One Shoulder Tees',
         items:[
-
-          ['Shell Tee',2850,'Free Size'],
 
           ['Margarita Tee',2850,'Free Size'],
 
@@ -470,8 +456,7 @@
         ]
       },
 
-      // PANTS
-      // All available sizes retained.
+      // PANTS - 4 DESIGNS
 
       {
         title:'Pants',
@@ -491,10 +476,18 @@
     ];
 
     // Hidden products:
+    // Yellow Basic
     // Light Green V Short
+    // Blue V Long
     // Dark Blue Wrap
     // Light Blue Wrap
-    // London Tee (White London Tee)
+    // Black Shoulder Top
+    // White Tie Shirt
+    // Maza Shirt
+    // Blue Short Dress
+    // Dark Blue Long Dress
+    // Shell Tee
+    // London Tee
     // Black Crush Pant
 
     const imageIcon =
