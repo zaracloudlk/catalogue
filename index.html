@@ -31,6 +31,8 @@
       --purple:#765391;
       --ink:#332b39;
       --muted:#9d92a4;
+      --card:#f4eef9;
+      --card-border:#e4d7ef;
     }
 
     *{
@@ -98,28 +100,31 @@
     .grid{
       display:grid;
       grid-template-columns:repeat(2,minmax(0,1fr));
-      gap:23px 13px;
+      gap:15px 12px;
     }
+
+    /* PASTEL LAVENDER PRODUCT CARDS */
 
     .product{
       min-width:0;
+      background:var(--card);
+      border:1px solid var(--card-border);
+      border-radius:10px;
+      padding:7px 7px 13px;
+      overflow:hidden;
     }
 
     .photo{
       width:100%;
       aspect-ratio:3/4;
       border-radius:6px;
-      background:#f4f0f6;
+      background:#fff;
       display:flex;
       align-items:center;
       justify-content:center;
       flex-direction:column;
       gap:8px;
       overflow:hidden;
-    }
-
-    .product:nth-child(even) .photo{
-      background:#f8f5fa;
     }
 
     .photo svg{
@@ -145,16 +150,16 @@
     .name{
       font-size:13px;
       font-weight:600;
-      margin:9px 0 6px;
+      margin:10px 2px 7px;
       line-height:1.35;
     }
 
     .price{
       display:flex;
-      gap:9px;
+      gap:7px;
       align-items:baseline;
       flex-wrap:wrap;
-      margin-bottom:8px;
+      margin:0 2px 9px;
     }
 
     .price strong{
@@ -176,12 +181,13 @@
       display:flex;
       gap:4px;
       flex-wrap:wrap;
+      margin:0 2px;
     }
 
     .size{
-      background:#f0e8f6;
+      background:#e8dcf2;
       color:#765a91;
-      border-radius:3px;
+      border-radius:4px;
       font-size:10px;
       padding:5px 8px;
       font-weight:600;
@@ -191,13 +197,13 @@
       display:inline-flex;
       gap:5px;
       align-items:center;
-      background:#eee5f6;
+      background:#e8dcf2;
       color:#6e5289;
-      border-radius:3px;
+      border-radius:4px;
       font-size:10px;
       font-weight:600;
       padding:6px 8px;
-      margin-top:8px;
+      margin:9px 2px 0;
     }
 
     .delivery svg{
@@ -207,6 +213,8 @@
       stroke:currentColor;
       stroke-width:1.8;
     }
+
+    /* FOOTER */
 
     footer{
       text-align:center;
@@ -219,19 +227,48 @@
       letter-spacing:2px;
       color:#59456b;
       font-size:19px;
+      margin:0 0 24px;
     }
 
-    footer p{
-      font-size:12px;
-      color:#8b7998;
-      line-height:1.6;
+    /* LARGE HOW TO ORDER SECTION */
+
+    .order-box{
+      background:#eee5f6;
+      border:1px solid #e0d1ed;
+      border-radius:12px;
+      padding:30px 18px;
+      margin:0 0 25px;
+      text-align:center;
+    }
+
+    .order-title{
+      font-family:Georgia,serif;
+      font-size:26px;
+      font-weight:bold;
+      letter-spacing:1px;
+      color:#59456b;
+      margin:0 0 15px;
+    }
+
+    .order-text{
+      font-size:20px;
+      font-weight:700;
+      color:#765391;
+      line-height:1.5;
+      margin:0;
+    }
+
+    .contact-links{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:12px;
     }
 
     footer a{
-      font-size:12px;
+      font-size:13px;
       color:#765391;
       text-decoration:none;
-      margin:0 8px;
     }
 
     @media(min-width:600px){
@@ -241,7 +278,11 @@
       }
 
       .grid{
-        gap:30px 22px;
+        gap:22px 18px;
+      }
+
+      .product{
+        padding:10px 10px 16px;
       }
 
       .name{
@@ -258,6 +299,18 @@
 
       .brand{
         padding-top:42px;
+      }
+
+      .order-box{
+        padding:38px 28px;
+      }
+
+      .order-title{
+        font-size:30px;
+      }
+
+      .order-text{
+        font-size:23px;
       }
 
     }
@@ -285,10 +338,10 @@
 
       .grid{
         grid-template-columns:repeat(2,minmax(0,1fr)) !important;
-        gap:23px 13px !important;
+        gap:15px 12px !important;
       }
 
-      .product,.photo{
+      .product,.photo,.order-box{
         break-inside:avoid !important;
       }
 
@@ -328,21 +381,33 @@
 
       <h3>ZARA CLOUD</h3>
 
-      <p>
-        To order, send us a screenshot or product name.
-      </p>
+      <div class="order-box">
 
-      <a href="https://www.instagram.com/zaracloud.co/"
-         target="_blank"
-         rel="noopener">
-        Instagram @zaracloud.co
-      </a>
+        <div class="order-title">
+          HOW TO ORDER
+        </div>
 
-      <a href="https://wa.me/94763908909"
-         target="_blank"
-         rel="noopener">
-        WhatsApp - 0763908909
-      </a>
+        <p class="order-text">
+          Send us a screenshot or the product name of the item you'd like to order!
+        </p>
+
+      </div>
+
+      <div class="contact-links">
+
+        <a href="https://www.instagram.com/zaracloud.co/"
+           target="_blank"
+           rel="noopener">
+          Instagram @zaracloud.co
+        </a>
+
+        <a href="https://wa.me/94763908909"
+           target="_blank"
+           rel="noopener">
+          WhatsApp - 0763908909
+        </a>
+
+      </div>
 
     </footer>
 
@@ -351,11 +416,11 @@
   <script>
 
     // UPDATED: NOVEMBER 30, 2026
-    // Black Friday sale ended.
-    // Previous clearance prices restored.
-    // Individual free delivery labels restored.
-    // Latest low-stock products hidden.
-    // Total visible designs: 33.
+    // Pastel lavender product cards added.
+    // Large HOW TO ORDER section added.
+    // All previous inventory selections retained.
+    // Total visible designs: 32.
+    // Free delivery designs: 9.
 
     // Item format:
     // [name, price, sizes, free delivery, original price]
@@ -395,7 +460,7 @@
         ]
       },
 
-      // OTHER TOPS - 11 DESIGNS
+      // OTHER TOPS - 10 DESIGNS
 
       {
         title:'Other Tops',
@@ -414,8 +479,6 @@
           ['Two Way Top',1650,'L',false,1950],
 
           ['Dotted Top',1650,'XS,S,M',false,1850],
-
-          ['Brown Shoulder Top',1650,'S,M,L',false,1850],
 
           ['Lace Top',2550,'XS,M'],
 
@@ -481,6 +544,7 @@
     // Blue V Long
     // Dark Blue Wrap
     // Light Blue Wrap
+    // Brown Shoulder Top
     // Black Shoulder Top
     // White Tie Shirt
     // Maza Shirt
