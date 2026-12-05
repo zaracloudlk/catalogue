@@ -1,703 +1,840 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff">
-
-  <title>ZaraCloud | Catalogue</title>
-
-  <meta name="description" content="Browse our available styles and sizes. COD available and islandwide delivery.">
-
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="ZaraCloud">
-  <meta property="og:title" content="ZARACLOUD.CO | Catalogue">
-  <meta property="og:description" content="Check out our available styles and sizes.">
-  <meta property="og:url" content="https://zaracloudlk.github.io/catalogue/">
-  <meta property="og:image" content="https://zaracloudlk.github.io/catalogue/preview-v2.png">
-  <meta property="og:image:secure_url" content="https://zaracloudlk.github.io/catalogue/preview-v2.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:alt" content="ZARA CLOUD">
-
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="ZARACLOUD.CO | Catalogue">
-  <meta name="twitter:description" content="Check out our available styles and sizes.">
-  <meta name="twitter:image" content="https://zaracloudlk.github.io/catalogue/preview-v2.png">
-
-  <style>
-
-    :root{
-      --lavender:#eee5f6;
-      --purple:#765391;
-      --ink:#332b39;
-      --muted:#9d92a4;
-      --card:#f4eef9;
-      --card-border:#e4d7ef;
-    }
-
-    *{
-      box-sizing:border-box;
-    }
-
-    body{
-      margin:0;
-      background:#fff;
-      color:var(--ink);
-      font-family:Arial,Helvetica,sans-serif;
-      -webkit-font-smoothing:antialiased;
-    }
-
-    .wrap{
-      max-width:850px;
-      margin:auto;
-      padding:0 14px;
-    }
-
-    .brand{
-      text-align:center;
-      padding:34px 0 23px;
-    }
-
-    .brand-name{
-      display:inline-block;
-      background:#e8def0;
-      color:#4f3e5c;
-      font-family:Georgia,serif;
-      font-size:29px;
-      letter-spacing:2px;
-      padding:16px 25px;
-    }
-
-    .brand p{
-      font-size:10px;
-      color:#8b7998;
-      letter-spacing:1.1px;
-      line-height:1.8;
-      margin:15px 0 0;
-    }
-
-    section{
-      padding:14px 0 30px;
-      border-bottom:1px solid #eee7f1;
-    }
-
-    h2{
-      text-align:center;
-      font-family:Georgia,serif;
-      font-weight:normal;
-      font-size:24px;
-      margin:12px 0 22px;
-      color:#4e3d5b;
-    }
-
-    .underline{
-      width:38px;
-      height:2px;
-      background:#d8c4e8;
-      margin:-12px auto 22px;
-    }
-
-    .grid{
-      display:grid;
-      grid-template-columns:repeat(2,minmax(0,1fr));
-      gap:15px 12px;
-    }
-
-    /* PASTEL LAVENDER PRODUCT CARDS */
-
-    .product{
-      min-width:0;
-      background:var(--card);
-      border:1px solid var(--card-border);
-      border-radius:10px;
-      padding:7px 7px 13px;
-      overflow:hidden;
-    }
-
-    .photo{
-      width:100%;
-      aspect-ratio:3/4;
-      border-radius:6px;
-      background:#fff;
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      flex-direction:column;
-      gap:8px;
-      overflow:hidden;
-    }
-
-    .photo svg{
-      width:29px;
-      height:29px;
-      stroke:#b5a2c2;
-      fill:none;
-      stroke-width:1.5;
-    }
-
-    .photo span{
-      font-size:11px;
-      color:#a28eaf;
-    }
-
-    .photo img{
-      display:block;
-      width:100%;
-      height:100%;
-      object-fit:cover;
-    }
-
-    .name{
-      font-size:13px;
-      font-weight:600;
-      margin:10px 2px 7px;
-      line-height:1.35;
-    }
-
-    .price{
-      display:flex;
-      gap:7px;
-      align-items:baseline;
-      flex-wrap:wrap;
-      margin:0 2px 9px;
-    }
-
-    .price strong{
-      font-size:14px;
-      color:#332b39;
-    }
-
-    .sale-price{
-      color:var(--purple) !important;
-    }
-
-    .old{
-      color:var(--muted);
-      text-decoration:line-through;
-      font-size:11px;
-    }
-
-    /* HIGHLIGHTED SIZE BOXES */
-
-    .sizes{
-      display:flex;
-      gap:4px;
-      flex-wrap:wrap;
-      margin:0 2px;
-    }
-
-    .size{
-      display:inline-flex;
-      align-items:center;
-      justify-content:center;
-      background:#ffffff;
-      border:1px solid #bba3d1;
-      color:#59456b;
-      border-radius:4px;
-      font-size:12px;
-      font-weight:700;
-      padding:5px 7px;
-      min-width:24px;
-      line-height:1.2;
-    }
-
-    /* HIGHLIGHTED FREE DELIVERY LABEL */
-
-    .delivery{
-      display:inline-flex;
-      align-items:center;
-      justify-content:center;
-      gap:5px;
-      background:#765391;
-      color:#ffffff;
-      border-radius:4px;
-      font-size:11px;
-      font-weight:700;
-      padding:7px 8px;
-      margin:9px 2px 0;
-      max-width:100%;
-      line-height:1.3;
-    }
-
-    .delivery svg{
-      width:15px;
-      height:15px;
-      flex-shrink:0;
-      fill:none;
-      stroke:#ffffff;
-      stroke-width:1.8;
-      stroke-linecap:round;
-      stroke-linejoin:round;
-    }
-
-    /* FOOTER */
-
-    footer{
-      text-align:center;
-      padding:36px 0 45px;
-    }
-
-    footer h3{
-      font-family:Georgia,serif;
-      font-weight:normal;
-      letter-spacing:2px;
-      color:#59456b;
-      font-size:19px;
-      margin:0 0 24px;
-    }
-
-    /* HOW TO ORDER SECTION */
-
-    .order-box{
-      background:#eee5f6;
-      border:1px solid #e0d1ed;
-      border-radius:12px;
-      padding:30px 18px;
-      margin:0 0 25px;
-      text-align:center;
-    }
-
-    .order-title{
-      font-family:Georgia,serif;
-      font-size:26px;
-      font-weight:bold;
-      letter-spacing:1px;
-      color:#59456b;
-      margin:0 0 15px;
-    }
-
-    .order-text{
-      font-size:16px;
-      font-weight:700;
-      color:#765391;
-      line-height:1.5;
-      margin:0;
-    }
-
-    .contact-links{
-      display:flex;
-      flex-direction:column;
-      align-items:center;
-      gap:12px;
-    }
-
-    footer a{
-      font-size:13px;
-      color:#765391;
-      text-decoration:none;
-    }
-
-    /* DESKTOP LAYOUT */
-
-    @media(min-width:600px){
-
-      .wrap{
-        padding:0 28px;
-      }
-
-      .grid{
-        gap:22px 18px;
-      }
-
-      .product{
-        padding:10px 10px 16px;
-      }
-
-      .name{
-        font-size:15px;
-      }
-
-      .price strong{
-        font-size:16px;
-      }
-
-      .size{
-        font-size:12px;
-      }
-
-      .brand{
-        padding-top:42px;
-      }
-
-      .order-box{
-        padding:38px 28px;
-      }
-
-      .order-title{
-        font-size:30px;
-      }
-
-      .order-text{
-        font-size:18px;
-      }
-
-    }
-
-    /* PRINT LAYOUT */
-
-    @media print{
-
-      @page{
-        size:110mm 1800mm;
-        margin:0;
-      }
-
-      html,body{
-        width:110mm !important;
-        margin:0 !important;
-        padding:0 !important;
-        -webkit-print-color-adjust:exact !important;
-        print-color-adjust:exact !important;
-      }
-
-      .wrap{
-        width:100% !important;
-        max-width:none !important;
-        padding:0 14px !important;
-      }
-
-      .grid{
-        grid-template-columns:repeat(2,minmax(0,1fr)) !important;
-        gap:15px 12px !important;
-      }
-
-      .product,.photo,.order-box{
-        break-inside:avoid !important;
-      }
-
-      section{
-        break-inside:auto !important;
-      }
-
-      .brand{
-        padding-top:34px !important;
-      }
-
-    }
-
-  </style>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>ZaraCloud | Catalogue</title>
+
+<meta name="description" content="Browse our available styles and sizes. COD available and islandwide delivery.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZaraCloud">
+<meta property="og:title" content="ZARACLOUD.CO | Catalogue">
+<meta property="og:description" content="Check out our available styles and sizes.">
+<meta property="og:url" content="https://zaracloudlk.github.io/catalogue/">
+<meta property="og:image" content="https://zaracloudlk.github.io/catalogue/preview-v2.png">
+<meta property="og:image:secure_url" content="https://zaracloudlk.github.io/catalogue/preview-v2.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="ZARA CLOUD">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ZARACLOUD.CO | Catalogue">
+<meta name="twitter:description" content="Check out our available styles and sizes.">
+<meta name="twitter:image" content="https://zaracloudlk.github.io/catalogue/preview-v2.png">
+
+<style>
+:root{
+  --lavender:#eee7f5;
+  --purple:#765391;
+  --headline:#59456b;
+  --ink:#332b39;
+  --muted:#9d92a4;
+  --card:#f4eef9;
+  --card-border:#e4d7ef;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  background:#ffffff;
+  color:var(--ink);
+  font-family:Arial,Helvetica,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+
+.wrap{
+  max-width:850px;
+  margin:auto;
+  padding:0 14px;
+}
+
+.brand{
+  text-align:center;
+  padding:34px 0 23px;
+}
+
+.brand-name{
+  display:inline-block;
+  background:#e8def0;
+  color:#4f3e5c;
+  font-family:Georgia,serif;
+  font-size:29px;
+  letter-spacing:2px;
+  padding:16px 25px;
+}
+
+.brand p{
+  font-size:10px;
+  color:#8b7998;
+  letter-spacing:1.1px;
+  line-height:1.8;
+  margin:15px 0 0;
+}
+
+/* WEEKEND SALE BANNERS */
+
+.sale-banner{
+  background:var(--lavender);
+  color:var(--headline);
+  border-radius:12px;
+  padding:27px 15px;
+  text-align:center;
+  margin:10px 0 20px;
+}
+
+.sale-heading{
+  font-family:Arial,Helvetica,sans-serif;
+  font-size:clamp(24px,7vw,42px);
+  font-weight:800;
+  line-height:1.15;
+  margin:0 0 23px;
+  letter-spacing:-0.6px;
+}
+
+.basic-offer{
+  font-family:Georgia,'Times New Roman',serif;
+  font-size:clamp(16px,4.4vw,25px);
+  font-weight:400;
+  line-height:1.5;
+  margin:0 0 12px;
+}
+
+.free-delivery-heading{
+  font-family:Arial,Helvetica,sans-serif;
+  font-size:clamp(26px,7.5vw,46px);
+  font-weight:800;
+  line-height:1.15;
+  letter-spacing:-0.7px;
+  margin:0 0 23px;
+}
+
+.sale-validity{
+  font-family:Georgia,'Times New Roman',serif;
+  font-size:clamp(13px,3.6vw,19px);
+  font-style:italic;
+  line-height:1.5;
+  margin:0;
+}
+
+.discount-banner{
+  margin-top:26px;
+  margin-bottom:12px;
+}
+
+.discount-amount{
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+  gap:15px;
+  font-family:Arial,Helvetica,sans-serif;
+  font-weight:800;
+  margin:15px 0 20px;
+}
+
+.save-word{
+  font-size:clamp(36px,12vw,82px);
+  letter-spacing:-1.5px;
+  line-height:1;
+}
+
+.discount-number{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+
+.up-to{
+  font-size:clamp(11px,3vw,17px);
+  font-weight:400;
+  line-height:1;
+  margin-left:4px;
+  margin-bottom:2px;
+}
+
+.percentage{
+  font-size:clamp(45px,15vw,100px);
+  font-weight:800;
+  line-height:0.95;
+  letter-spacing:-2px;
+}
+
+.selected-styles{
+  font-family:Georgia,'Times New Roman',serif;
+  font-size:clamp(17px,4.5vw,25px);
+  font-weight:400;
+  margin:0 0 18px;
+}
+
+/* CATALOGUE */
+
+section{
+  padding:14px 0 30px;
+  border-bottom:1px solid #eee7f1;
+}
+
+h2{
+  text-align:center;
+  font-family:Georgia,serif;
+  font-weight:normal;
+  font-size:24px;
+  margin:12px 0 22px;
+  color:#4e3d5b;
+}
+
+.underline{
+  width:38px;
+  height:2px;
+  background:#d8c4e8;
+  margin:-12px auto 22px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:15px 12px;
+}
+
+.product{
+  min-width:0;
+  background:var(--card);
+  border:1px solid var(--card-border);
+  border-radius:10px;
+  padding:7px 7px 13px;
+  overflow:hidden;
+}
+
+.photo{
+  width:100%;
+  aspect-ratio:3/4;
+  border-radius:6px;
+  background:#ffffff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  gap:8px;
+  overflow:hidden;
+}
+
+.photo svg{
+  width:29px;
+  height:29px;
+  stroke:#b5a2c2;
+  fill:none;
+  stroke-width:1.5;
+}
+
+.photo span{
+  font-size:11px;
+  color:#a28eaf;
+}
+
+.photo img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.name{
+  font-size:13px;
+  font-weight:600;
+  margin:10px 2px 7px;
+  line-height:1.35;
+}
+
+.price{
+  display:flex;
+  gap:7px;
+  align-items:baseline;
+  flex-wrap:wrap;
+  margin:0 2px 9px;
+}
+
+.price strong{
+  font-size:14px;
+  color:#332b39;
+}
+
+.sale-price{
+  color:var(--purple)!important;
+}
+
+.old{
+  color:var(--muted);
+  text-decoration:line-through;
+  font-size:11px;
+}
+
+.sizes{
+  display:flex;
+  gap:4px;
+  flex-wrap:wrap;
+  margin:0 2px;
+}
+
+.size{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  background:#ffffff;
+  border:1px solid #bba3d1;
+  color:#59456b;
+  border-radius:4px;
+  font-size:12px;
+  font-weight:700;
+  padding:5px 7px;
+  min-width:24px;
+  line-height:1.2;
+}
+
+.delivery{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:5px;
+  background:#765391;
+  color:#ffffff;
+  border-radius:4px;
+  font-size:11px;
+  font-weight:700;
+  padding:7px 8px;
+  margin:9px 2px 0;
+  max-width:100%;
+  line-height:1.3;
+}
+
+.delivery svg{
+  width:15px;
+  height:15px;
+  flex-shrink:0;
+  fill:none;
+  stroke:#ffffff;
+  stroke-width:1.8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+/* FOOTER */
+
+footer{
+  text-align:center;
+  padding:36px 0 45px;
+}
+
+footer h3{
+  font-family:Georgia,serif;
+  font-weight:normal;
+  letter-spacing:2px;
+  color:#59456b;
+  font-size:19px;
+  margin:0 0 24px;
+}
+
+.order-box{
+  background:#eee5f6;
+  border:1px solid #e0d1ed;
+  border-radius:12px;
+  padding:30px 18px;
+  margin:0 0 25px;
+  text-align:center;
+}
+
+.order-title{
+  font-family:Georgia,serif;
+  font-size:26px;
+  font-weight:bold;
+  letter-spacing:1px;
+  color:#59456b;
+  margin:0 0 15px;
+}
+
+.order-text{
+  font-size:16px;
+  font-weight:700;
+  color:#765391;
+  line-height:1.5;
+  margin:0;
+}
+
+.sale-information{
+  margin:22px 0 0;
+  padding-top:18px;
+  border-top:1px solid #d8c4e8;
+  color:#59456b;
+  font-size:13px;
+  line-height:1.8;
+}
+
+.sale-information p{
+  margin:5px 0;
+}
+
+.contact-links{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:12px;
+}
+
+footer a{
+  font-size:13px;
+  color:#765391;
+  text-decoration:none;
+}
+
+@media(min-width:600px){
+  .wrap{
+    padding:0 28px;
+  }
+
+  .grid{
+    gap:22px 18px;
+  }
+
+  .product{
+    padding:10px 10px 16px;
+  }
+
+  .name{
+    font-size:15px;
+  }
+
+  .price strong{
+    font-size:16px;
+  }
+
+  .size{
+    font-size:12px;
+  }
+
+  .brand{
+    padding-top:42px;
+  }
+
+  .sale-banner{
+    padding:38px 25px;
+  }
+
+  .order-box{
+    padding:38px 28px;
+  }
+
+  .order-title{
+    font-size:30px;
+  }
+
+  .order-text{
+    font-size:18px;
+  }
+}
+
+@media print{
+  @page{
+    size:110mm 1800mm;
+    margin:0;
+  }
+
+  html,body{
+    width:110mm!important;
+    margin:0!important;
+    padding:0!important;
+    -webkit-print-color-adjust:exact!important;
+    print-color-adjust:exact!important;
+  }
+
+  .wrap{
+    width:100%!important;
+    max-width:none!important;
+    padding:0 14px!important;
+  }
+
+  .grid{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:15px 12px!important;
+  }
+
+  .product,.photo,.order-box,.sale-banner{
+    break-inside:avoid!important;
+  }
+
+  section{
+    break-inside:auto!important;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <main class="wrap">
+<main class="wrap">
 
-    <header class="brand">
+<header class="brand">
+  <div class="brand-name">ZARACLOUD.CO</div>
+  <p>COD AVAILABLE · ISLANDWIDE DELIVERY · LIMITED STOCK</p>
+</header>
 
-      <div class="brand-name">
-        ZARACLOUD.CO
-      </div>
+<!-- BASICS WEEKEND SALE -->
+
+<div class="sale-banner">
+
+  <div class="sale-heading">
+    WEEKEND SALE
+  </div>
+
+  <p class="basic-offer">
+    Buy any 2 Basic colours &amp; get
+  </p>
+
+  <div class="free-delivery-heading">
+    FREE DELIVERY
+  </div>
+
+  <p class="sale-validity">
+    Valid for December 5th &amp; 6th only
+  </p>
+
+</div>
+
+<div id="catalogue"></div>
+
+<footer>
+
+  <h3>ZARA CLOUD</h3>
+
+  <div class="order-box">
+
+    <div class="order-title">
+      HOW TO ORDER
+    </div>
+
+    <p class="order-text">
+      Send us a screenshot or the product name of the item you'd like to order!
+    </p>
+
+    <div class="sale-information">
 
       <p>
-        COD AVAILABLE · ISLANDWIDE DELIVERY · LIMITED STOCK
+        <strong>Valid for December 5th &amp; 6th only.</strong>
       </p>
 
-    </header>
+      <p>
+        All orders will be dispatched on December 7th.
+      </p>
 
-    <div id="catalogue"></div>
+      <p>
+        Delivery within 1–3 days after dispatch.
+      </p>
 
-    <footer>
+      <p>
+        Payments: Cash on Delivery / Bank Transfer
+      </p>
 
-      <h3>ZARA CLOUD</h3>
+    </div>
 
-      <div class="order-box">
+  </div>
 
-        <div class="order-title">
-          HOW TO ORDER
+  <div class="contact-links">
+
+    <a href="https://www.instagram.com/zaracloud.co/"
+       target="_blank"
+       rel="noopener">
+       Instagram @zaracloud.co
+    </a>
+
+    <a href="https://wa.me/94763908909"
+       target="_blank"
+       rel="noopener">
+       WhatsApp - 0763908909
+    </a>
+
+  </div>
+
+</footer>
+
+</main>
+
+<script>
+
+// WEEKEND SALE: DECEMBER 5TH & 6TH, 2026
+// 32 designs.
+// 9 individual free delivery items.
+// Buy any 2 Basics & get free delivery.
+//
+// Product format:
+// [name, selling price, sizes, free delivery, original price]
+
+const collections = [
+
+  {
+    title:'Basics',
+    items:[
+
+      ['Black Basic',1750,'S,L'],
+
+      ['Red Basic',1750,'S,M'],
+
+      ['White Basic',1750,'XS,S,M,L'],
+
+      ['Light Green Basic',1500,'XS,S,M,L',true,1750],
+
+      ['Mint Basic',1750,'XS,S'],
+
+      ['Dark Green Basic',1750,'M'],
+
+      ['Dark Blue Basic',1750,'XS,S'],
+
+      ['Sky Blue Basic',1750,'L'],
+
+      ['Light Blue Basic',1750,'S,M'],
+
+      ['Pink Basic',1750,'M'],
+
+      ['Brown Basic',1750,'XS,S,M,L'],
+
+      ['Rosewood Basic',1500,'S',true,1750]
+
+    ]
+  },
+
+  {
+    title:'Other Tops',
+    items:[
+
+      ['Cherry Top',2350,'XS,M,L',true],
+
+      ['Girly Top',2000,'XS,S,M,L'],
+
+      ['Blue V Short',1750,'L',false,2000],
+
+      ['White V Short',1750,'S,M',false,2000],
+
+      ['White V Long',1950,'XS,L',false,2150],
+
+      ['Two Way Top',1650,'L',false,1950],
+
+      ['Dotted Top',1650,'XS,S,M',false,1850],
+
+      ['Lace Top',2550,'XS,M'],
+
+      ['Tie Halter',2450,'XS,S,M,L'],
+
+      ['Bodysuit',2550,'XS,S,M,L']
+
+    ]
+  },
+
+  {
+    title:'Dresses',
+    items:[
+
+      ['Burgundy Long Dress',2650,'XS,S,M',true],
+
+      ['Black Long Dress',2650,'S,M,L',true],
+
+      ['Brown Short Dress',2500,'XS,S,M,L',true,2580],
+
+      ['Black Short Dress',2500,'XS,S',true,2580]
+
+    ]
+  },
+
+  {
+    title:'One Shoulder Tees',
+    items:[
+
+      ['Margarita Tee',2850,'Free Size'],
+
+      ['Black London Tee',2850,'Free Size']
+
+    ]
+  },
+
+  {
+    title:'Pants',
+    items:[
+
+      ['Black Linen Pant',2750,'Free Size'],
+
+      ['White Linen Pant',2750,'Free Size'],
+
+      ['White Crush Pant',2500,'M',true],
+
+      ['Brown Crush Pant',2500,'S,M',true]
+
+    ]
+  }
+
+];
+
+const imageIcon = `
+<svg viewBox="0 0 24 24" aria-hidden="true">
+  <rect x="3" y="3" width="18" height="18" rx="2"/>
+  <circle cx="8.5" cy="8.5" r="1.5"/>
+  <path d="m3 17 5-5 4 4 3-3 6 6"/>
+</svg>`;
+
+const truckIcon = `
+<svg viewBox="0 0 24 24" aria-hidden="true">
+  <path d="M3 6h11v11H3zM14 10h4l3 4v3h-7z"/>
+  <circle cx="7.5" cy="18" r="2"/>
+  <circle cx="17.5" cy="18" r="2"/>
+</svg>`;
+
+const discountBanner = `
+<div class="sale-banner discount-banner">
+
+  <div class="sale-heading">
+    WEEKEND SALE
+  </div>
+
+  <div class="discount-amount">
+
+    <span class="save-word">
+      SAVE
+    </span>
+
+    <div class="discount-number">
+
+      <span class="up-to">
+        up to
+      </span>
+
+      <span class="percentage">
+        35%
+      </span>
+
+    </div>
+
+  </div>
+
+  <p class="selected-styles">
+    On selected styles
+  </p>
+
+  <p class="sale-validity">
+    Valid for December 5th &amp; 6th only
+  </p>
+
+</div>`;
+
+const slug = name =>
+  name.toLowerCase()
+  .replace(/[^a-z0-9]+/g,'-')
+  .replace(/^-|-$/g,'');
+
+const money = n =>
+  n === null
+  ? 'DM for price'
+  : 'Rs. ' + n.toLocaleString('en-US');
+
+const safe = s =>
+  String(s).replace(/[&<>"']/g,c=>({
+    '&':'&amp;',
+    '<':'&lt;',
+    '>':'&gt;',
+    '"':'&quot;',
+    "'":'&#39;'
+  }[c]));
+
+const root = document.getElementById('catalogue');
+
+collections.forEach(collection=>{
+
+  if(!collection.items.length) return;
+
+  // Second Weekend Sale banner after Basics.
+
+  if(collection.title === 'Other Tops'){
+    root.insertAdjacentHTML('beforeend',discountBanner);
+  }
+
+  const section = document.createElement('section');
+
+  section.innerHTML =
+    '<h2>' + safe(collection.title) + '</h2>' +
+    '<div class="underline"></div>' +
+    '<div class="grid"></div>';
+
+  const grid = section.querySelector('.grid');
+
+  collection.items.forEach(
+    ([name,price,sizes,free=false,original])=>{
+
+      const product = document.createElement('article');
+
+      product.className = 'product';
+
+      const photoName = slug(name) + '.jpg';
+
+      const showOldPrice =
+        price !== null && original && original > price;
+
+      product.innerHTML = `
+
+        <div class="photo">
+          ${imageIcon}
+          <span>Product photo</span>
         </div>
 
-        <p class="order-text">
-          Send us a screenshot or the product name of the item you'd like to order!
-        </p>
+        <div class="name">
+          ${safe(name)}
+        </div>
 
-      </div>
+        <div class="price">
 
-      <div class="contact-links">
+          ${showOldPrice
+            ? `<span class="old">${money(original)}</span>`
+            : ''}
 
-        <a href="https://www.instagram.com/zaracloud.co/"
-           target="_blank"
-           rel="noopener">
-          Instagram @zaracloud.co
-        </a>
+          <strong class="${showOldPrice ? 'sale-price' : ''}">
+            ${money(price)}
+          </strong>
 
-        <a href="https://wa.me/94763908909"
-           target="_blank"
-           rel="noopener">
-          WhatsApp - 0763908909
-        </a>
+        </div>
 
-      </div>
+        <div class="sizes">
 
-    </footer>
+          ${sizes.split(',').map(size=>
+            `<span class="size">${safe(size)}</span>`
+          ).join('')}
 
-  </main>
+        </div>
 
-  <script>
+        ${free
+          ? `<div class="delivery">
+               ${truckIcon}
+               <span>FREE DELIVERY</span>
+             </div>`
+          : ''}
 
-    // UPDATED: NOVEMBER 30, 2026
-    // Pastel lavender product cards retained.
-    // White size boxes with purple borders.
-    // Solid purple free delivery labels.
-    // White lorry icon before FREE DELIVERY.
-    // Total visible designs: 32.
-    // Free delivery designs: 9.
+      `;
 
-    // Item format:
-    // [name, price, sizes, free delivery, original price]
+      const img = new Image();
 
-    const collections = [
+      img.alt = name;
 
-      // BASICS - 12 DESIGNS
+      img.loading = 'eager';
 
-      {
-        title:'Basics',
-        items:[
+      img.onload = ()=>{
+        const box = product.querySelector('.photo');
+        box.replaceChildren(img);
+      };
 
-          ['Black Basic',1750,'S,L'],
+      img.src = 'images/' + photoName;
 
-          ['Red Basic',1750,'S,M'],
+      grid.appendChild(product);
 
-          ['White Basic',1750,'XS,S,M,L'],
+    }
+  );
 
-          ['Light Green Basic',1500,'XS,S,M,L',true,1750],
+  root.appendChild(section);
 
-          ['Mint Basic',1750,'XS,S'],
+});
 
-          ['Dark Green Basic',1750,'M'],
-
-          ['Dark Blue Basic',1750,'XS,S'],
-
-          ['Sky Blue Basic',1750,'L'],
-
-          ['Light Blue Basic',1750,'S,M'],
-
-          ['Pink Basic',1750,'M'],
-
-          ['Brown Basic',1750,'XS,S,M,L'],
-
-          ['Rosewood Basic',1750,'S',true]
-
-        ]
-      },
-
-      // OTHER TOPS - 10 DESIGNS
-
-      {
-        title:'Other Tops',
-        items:[
-
-          ['Cherry Top',2350,'XS,M,L',true],
-
-          ['Girly Top',2000,'XS,S,M,L'],
-
-          ['Blue V Short',1750,'L',false,2000],
-
-          ['White V Short',1750,'S,M',false,2000],
-
-          ['White V Long',1950,'XS,L',false,2150],
-
-          ['Two Way Top',1650,'L',false,1950],
-
-          ['Dotted Top',1650,'XS,S,M',false,1850],
-
-          ['Lace Top',2550,'XS,M'],
-
-          ['Tie Halter',2450,'XS,S,M,L'],
-
-          ['Bodysuit',2550,'XS,S,M,L']
-
-        ]
-      },
-
-      // DRESSES - 4 DESIGNS
-
-      {
-        title:'Dresses',
-        items:[
-
-          ['Burgundy Long Dress',2650,'XS,S,M',true],
-
-          ['Black Long Dress',2650,'S,M,L',true],
-
-          ['Brown Short Dress',2500,'XS,S,M,L',true,2580],
-
-          ['Black Short Dress',2500,'XS,S',true,2580]
-
-        ]
-      },
-
-      // ONE SHOULDER TEES - 2 DESIGNS
-
-      {
-        title:'One Shoulder Tees',
-        items:[
-
-          ['Margarita Tee',2850,'Free Size'],
-
-          ['Black London Tee',2850,'Free Size']
-
-        ]
-      },
-
-      // PANTS - 4 DESIGNS
-
-      {
-        title:'Pants',
-        items:[
-
-          ['Black Linen Pant',2750,'Free Size'],
-
-          ['White Linen Pant',2750,'Free Size'],
-
-          ['White Crush Pant',2500,'M',true],
-
-          ['Brown Crush Pant',2500,'S,M',true]
-
-        ]
-      }
-
-    ];
-
-    // Hidden products:
-    // Yellow Basic
-    // Light Green V Short
-    // Blue V Long
-    // Dark Blue Wrap
-    // Light Blue Wrap
-    // Brown Shoulder Top
-    // Black Shoulder Top
-    // White Tie Shirt
-    // Maza Shirt
-    // Blue Short Dress
-    // Dark Blue Long Dress
-    // Shell Tee
-    // London Tee
-    // Black Crush Pant
-
-    const imageIcon =
-      '<svg viewBox="0 0 24 24" aria-hidden="true">' +
-      '<rect x="3" y="3" width="18" height="18" rx="2"/>' +
-      '<circle cx="8.5" cy="8.5" r="1.5"/>' +
-      '<path d="m3 17 5-5 4 4 3-3 6 6"/>' +
-      '</svg>';
-
-    const truckIcon =
-      '<svg viewBox="0 0 24 24" aria-hidden="true">' +
-      '<path d="M3 6h11v11H3zM14 10h4l3 4v3h-7z"/>' +
-      '<circle cx="7.5" cy="18" r="2"/>' +
-      '<circle cx="17.5" cy="18" r="2"/>' +
-      '</svg>';
-
-    const slug = name => name.toLowerCase()
-      .replace(/[^a-z0-9]+/g,'-')
-      .replace(/^-|-$/g,'');
-
-    const money = n =>
-      n === null
-        ? 'DM for price'
-        : 'Rs. ' + n.toLocaleString('en-US');
-
-    const safe = s => String(s).replace(/[&<>"']/g,c=>({
-      '&':'&amp;',
-      '<':'&lt;',
-      '>':'&gt;',
-      '"':'&quot;',
-      "'":'&#39;'
-    }[c]));
-
-    const root = document.getElementById('catalogue');
-
-    collections.forEach(collection => {
-
-      if(collection.items.length === 0) return;
-
-      const section = document.createElement('section');
-
-      section.innerHTML =
-        '<h2>' + safe(collection.title) + '</h2>' +
-        '<div class="underline"></div>' +
-        '<div class="grid"></div>';
-
-      const grid = section.querySelector('.grid');
-
-      collection.items.forEach(
-        ([name,price,sizes,free=false,original]) => {
-
-          const product = document.createElement('article');
-
-          product.className = 'product';
-
-          const photoName = slug(name) + '.jpg';
-
-          const showOldPrice =
-            price !== null &&
-            original &&
-            original > price;
-
-          product.innerHTML = `
-
-            <div class="photo">
-              ${imageIcon}
-              <span>Product photo</span>
-            </div>
-
-            <div class="name">
-              ${safe(name)}
-            </div>
-
-            <div class="price">
-
-              ${showOldPrice
-                ? `<span class="old">${money(original)}</span>`
-                : ''}
-
-              <strong class="${showOldPrice ? 'sale-price' : ''}">
-                ${money(price)}
-              </strong>
-
-            </div>
-
-            <div class="sizes">
-
-              ${sizes.split(',').map(size =>
-                `<span class="size">${safe(size)}</span>`
-              ).join('')}
-
-            </div>
-
-            ${free
-              ? `<div class="delivery">${truckIcon}<span>FREE DELIVERY</span></div>`
-              : ''}
-
-          `;
-
-          const img = new Image();
-
-          img.alt = name;
-
-          img.loading = 'eager';
-
-          img.onload = () => {
-
-            const box = product.querySelector('.photo');
-
-            box.replaceChildren(img);
-
-          };
-
-          img.src = 'images/' + photoName;
-
-          grid.appendChild(product);
-
-        }
-      );
-
-      root.appendChild(section);
-
-    });
-
-  </script>
+</script>
 
 </body>
 </html>
