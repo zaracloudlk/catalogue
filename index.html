@@ -386,6 +386,7 @@ footer a{
 }
 
 @media(min-width:600px){
+
   .wrap{
     padding:0 28px;
   }
@@ -429,9 +430,11 @@ footer a{
   .order-text{
     font-size:18px;
   }
+
 }
 
 @media print{
+
   @page{
     size:110mm 1800mm;
     margin:0;
@@ -463,7 +466,9 @@ footer a{
   section{
     break-inside:auto!important;
   }
+
 }
+
 </style>
 </head>
 
@@ -472,8 +477,15 @@ footer a{
 <main class="wrap">
 
 <header class="brand">
-  <div class="brand-name">ZARACLOUD.CO</div>
-  <p>COD AVAILABLE · ISLANDWIDE DELIVERY · LIMITED STOCK</p>
+
+  <div class="brand-name">
+    ZARACLOUD.CO
+  </div>
+
+  <p>
+    COD AVAILABLE · ISLANDWIDE DELIVERY · LIMITED STOCK
+  </p>
+
 </header>
 
 <!-- BASICS WEEKEND SALE -->
@@ -558,10 +570,11 @@ footer a{
 
 <script>
 
-// WEEKEND SALE: DECEMBER 5TH & 6TH, 2026
-// 32 designs.
-// 9 individual free delivery items.
-// Buy any 2 Basics & get free delivery.
+// UPDATED: DECEMBER 5TH, 2026
+// WEEKEND SALE: DECEMBER 5TH & 6TH
+// 28 available designs.
+// 7 individual free delivery items.
+// Buy any 2 Basic colours & get free delivery.
 //
 // Product format:
 // [name, selling price, sizes, free delivery, original price]
@@ -572,13 +585,11 @@ const collections = [
     title:'Basics',
     items:[
 
-      ['Black Basic',1750,'S,L'],
-
-      ['Red Basic',1750,'S,M'],
+      ['Black Basic',1750,'L'],
 
       ['White Basic',1750,'XS,S,M,L'],
 
-      ['Light Green Basic',1500,'XS,S,M,L',true,1750],
+      ['Light Green Basic',1250,'XS,S,M,L',false,1750],
 
       ['Mint Basic',1750,'XS,S'],
 
@@ -590,11 +601,9 @@ const collections = [
 
       ['Light Blue Basic',1750,'S,M'],
 
-      ['Pink Basic',1750,'M'],
-
       ['Brown Basic',1750,'XS,S,M,L'],
 
-      ['Rosewood Basic',1500,'S',true,1750]
+      ['Rosewood Basic',1250,'S',false,1750]
 
     ]
   },
@@ -607,21 +616,17 @@ const collections = [
 
       ['Girly Top',2000,'XS,S,M,L'],
 
-      ['Blue V Short',1750,'L',false,2000],
-
-      ['White V Short',1750,'S,M',false,2000],
-
-      ['White V Long',1950,'XS,L',false,2150],
+      ['White V Long',1950,'XS',false,2150],
 
       ['Two Way Top',1650,'L',false,1950],
 
       ['Dotted Top',1650,'XS,S,M',false,1850],
 
-      ['Lace Top',2550,'XS,M'],
+      ['Lace Top',2250,'XS,M',false,2550],
 
-      ['Tie Halter',2450,'XS,S,M,L'],
+      ['Tie Halter',2150,'XS,S,M,L',false,2450],
 
-      ['Bodysuit',2550,'XS,S,M,L']
+      ['Bodysuit',2250,'XS,S,M,L',false,2550]
 
     ]
   },
@@ -647,7 +652,7 @@ const collections = [
 
       ['Margarita Tee',2850,'Free Size'],
 
-      ['Black London Tee',2850,'Free Size']
+      ['Black London Tee',2650,'Free Size',false,2850]
 
     ]
   },
@@ -684,6 +689,7 @@ const truckIcon = `
 </svg>`;
 
 const discountBanner = `
+
 <div class="sale-banner discount-banner">
 
   <div class="sale-heading">
