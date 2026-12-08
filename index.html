@@ -22,6 +22,7 @@
 <meta name="twitter:image" content="https://zaracloudlk.github.io/catalogue/preview-v2.png">
 
 <style>
+
 :root{
   --lavender:#eee7f5;
   --purple:#765391;
@@ -50,6 +51,8 @@ body{
   padding:0 14px;
 }
 
+/* BRAND HEADER */
+
 .brand{
   text-align:center;
   padding:34px 0 23px;
@@ -73,101 +76,56 @@ body{
   margin:15px 0 0;
 }
 
-/* WEEKEND SALE BANNERS */
+/* HOW TO ORDER */
 
-.sale-banner{
-  background:var(--lavender);
-  color:var(--headline);
+.order-box{
+  background:#eee5f6;
+  border:1px solid #e0d1ed;
   border-radius:12px;
-  padding:27px 15px;
+  padding:30px 18px;
+  margin:0 0 22px;
   text-align:center;
-  margin:10px 0 20px;
 }
 
-.sale-heading{
-  font-family:Arial,Helvetica,sans-serif;
-  font-size:clamp(24px,7vw,42px);
-  font-weight:800;
-  line-height:1.15;
-  margin:0 0 23px;
-  letter-spacing:-0.6px;
+.order-title{
+  font-family:Georgia,serif;
+  font-size:26px;
+  font-weight:bold;
+  letter-spacing:1px;
+  color:#59456b;
+  margin:0 0 15px;
 }
 
-.basic-offer{
-  font-family:Georgia,'Times New Roman',serif;
-  font-size:clamp(16px,4.4vw,25px);
-  font-weight:400;
-  line-height:1.5;
-  margin:0 0 12px;
-}
-
-.free-delivery-heading{
-  font-family:Arial,Helvetica,sans-serif;
-  font-size:clamp(26px,7.5vw,46px);
-  font-weight:800;
-  line-height:1.15;
-  letter-spacing:-0.7px;
-  margin:0 0 23px;
-}
-
-.sale-validity{
-  font-family:Georgia,'Times New Roman',serif;
-  font-size:clamp(13px,3.6vw,19px);
-  font-style:italic;
+.order-text{
+  font-size:16px;
+  font-weight:700;
+  color:#765391;
   line-height:1.5;
   margin:0;
 }
 
-.discount-banner{
-  margin-top:26px;
-  margin-bottom:12px;
+.order-information{
+  margin:22px 0 0;
+  padding-top:18px;
+  border-top:1px solid #d8c4e8;
+  color:#59456b;
+  font-size:14px;
+  line-height:1.8;
 }
 
-.discount-amount{
-  display:flex;
-  align-items:flex-end;
-  justify-content:center;
-  gap:15px;
-  font-family:Arial,Helvetica,sans-serif;
-  font-weight:800;
-  margin:15px 0 20px;
+.order-information p{
+  margin:5px 0;
 }
 
-.save-word{
-  font-size:clamp(36px,12vw,82px);
-  letter-spacing:-1.5px;
-  line-height:1;
+.payment-methods{
+  margin-top:15px;
 }
 
-.discount-number{
-  display:flex;
-  flex-direction:column;
-  align-items:flex-start;
+.payment-title{
+  font-weight:700;
 }
 
-.up-to{
-  font-size:clamp(11px,3vw,17px);
-  font-weight:400;
-  line-height:1;
-  margin-left:4px;
-  margin-bottom:2px;
-}
-
-.percentage{
-  font-size:clamp(45px,15vw,100px);
-  font-weight:800;
-  line-height:0.95;
-  letter-spacing:-2px;
-}
-
-.selected-styles{
-  font-family:Georgia,'Times New Roman',serif;
-  font-size:clamp(17px,4.5vw,25px);
-  font-weight:400;
-  margin:0 0 18px;
-}
-
-/* CATALOGUE */
+/* CATALOGUE SECTIONS */
 
 section{
   padding:14px 0 30px;
@@ -195,6 +153,8 @@ h2{
   grid-template-columns:repeat(2,minmax(0,1fr));
   gap:15px 12px;
 }
+
+/* PRODUCT CARDS */
 
 .product{
   min-width:0;
@@ -258,15 +218,7 @@ h2{
   color:#332b39;
 }
 
-.sale-price{
-  color:var(--purple)!important;
-}
-
-.old{
-  color:var(--muted);
-  text-decoration:line-through;
-  font-size:11px;
-}
+/* SIZE BOXES */
 
 .sizes{
   display:flex;
@@ -289,6 +241,8 @@ h2{
   min-width:24px;
   line-height:1.2;
 }
+
+/* FREE DELIVERY LABEL */
 
 .delivery{
   display:inline-flex;
@@ -333,45 +287,6 @@ footer h3{
   margin:0 0 24px;
 }
 
-.order-box{
-  background:#eee5f6;
-  border:1px solid #e0d1ed;
-  border-radius:12px;
-  padding:30px 18px;
-  margin:0 0 25px;
-  text-align:center;
-}
-
-.order-title{
-  font-family:Georgia,serif;
-  font-size:26px;
-  font-weight:bold;
-  letter-spacing:1px;
-  color:#59456b;
-  margin:0 0 15px;
-}
-
-.order-text{
-  font-size:16px;
-  font-weight:700;
-  color:#765391;
-  line-height:1.5;
-  margin:0;
-}
-
-.sale-information{
-  margin:22px 0 0;
-  padding-top:18px;
-  border-top:1px solid #d8c4e8;
-  color:#59456b;
-  font-size:13px;
-  line-height:1.8;
-}
-
-.sale-information p{
-  margin:5px 0;
-}
-
 .contact-links{
   display:flex;
   flex-direction:column;
@@ -384,6 +299,8 @@ footer a{
   color:#765391;
   text-decoration:none;
 }
+
+/* DESKTOP */
 
 @media(min-width:600px){
 
@@ -415,10 +332,6 @@ footer a{
     padding-top:42px;
   }
 
-  .sale-banner{
-    padding:38px 25px;
-  }
-
   .order-box{
     padding:38px 28px;
   }
@@ -432,6 +345,8 @@ footer a{
   }
 
 }
+
+/* PRINT SETTINGS */
 
 @media print{
 
@@ -459,7 +374,7 @@ footer a{
     gap:15px 12px!important;
   }
 
-  .product,.photo,.order-box,.sale-banner{
+  .product,.photo,.order-box{
     break-inside:avoid!important;
   }
 
@@ -476,6 +391,8 @@ footer a{
 
 <main class="wrap">
 
+<!-- BRAND HEADER -->
+
 <header class="brand">
 
   <div class="brand-name">
@@ -488,65 +405,49 @@ footer a{
 
 </header>
 
-<!-- BASICS WEEKEND SALE -->
+<!-- HOW TO ORDER AT THE TOP -->
 
-<div class="sale-banner">
+<div class="order-box">
 
-  <div class="sale-heading">
-    WEEKEND SALE
+  <div class="order-title">
+    HOW TO ORDER
   </div>
 
-  <p class="basic-offer">
-    Buy any 2 Basic colours &amp; get
+  <p class="order-text">
+    Send us a screenshot or the product name of the item you'd like to order!
   </p>
 
-  <div class="free-delivery-heading">
-    FREE DELIVERY
+  <div class="order-information">
+
+    <p>
+      Delivery within 1–3 days.
+    </p>
+
+    <div class="payment-methods">
+
+      <div class="payment-title">
+        Payment methods:
+      </div>
+
+      <div>
+        Cash on Delivery / Bank Transfer
+      </div>
+
+    </div>
+
   </div>
-
-  <p class="sale-validity">
-    Valid for December 5th &amp; 6th only
-  </p>
 
 </div>
 
+<!-- PRODUCT CATALOGUE -->
+
 <div id="catalogue"></div>
+
+<!-- FOOTER -->
 
 <footer>
 
   <h3>ZARA CLOUD</h3>
-
-  <div class="order-box">
-
-    <div class="order-title">
-      HOW TO ORDER
-    </div>
-
-    <p class="order-text">
-      Send us a screenshot or the product name of the item you'd like to order!
-    </p>
-
-    <div class="sale-information">
-
-      <p>
-        <strong>Valid for December 5th &amp; 6th only.</strong>
-      </p>
-
-      <p>
-        All orders will be dispatched on December 7th.
-      </p>
-
-      <p>
-        Delivery within 1–3 days after dispatch.
-      </p>
-
-      <p>
-        Payments: Cash on Delivery / Bank Transfer
-      </p>
-
-    </div>
-
-  </div>
 
   <div class="contact-links">
 
@@ -570,13 +471,16 @@ footer a{
 
 <script>
 
-// UPDATED: DECEMBER 5TH, 2026
-// WEEKEND SALE: DECEMBER 5TH & 6TH
-// 30 available designs.
-// 7 individual free delivery items.
+// UPDATED: DECEMBER 8TH, 2026
+// 24 available designs.
+// 4 individual free delivery designs.
+// Weekend Sale removed.
+// Original prices restored.
+// Minimum stock: 4 pieces per size.
+// Black Linen Pant included as requested.
 //
 // Product format:
-// [name, selling price, sizes, free delivery, original price]
+// [name, selling price, sizes, free delivery]
 
 const collections = [
 
@@ -586,23 +490,30 @@ const collections = [
 
       ['Black Basic',1750,'L'],
 
-      ['White Basic',1750,'XS,S,M,L'],
+      ['Dark Blue Basic',1750,'S'],
 
-      ['Light Green Basic',1250,'XS,S,M,L',false,1750],
+      ['Brown Basic',1750,'S,M,L'],
+
+      ['Rosewood Basic',1750,'S'],
+
+      ['Light Green Basic',1750,'XS,S,M,L'],
 
       ['Mint Basic',1750,'XS,S'],
 
-      ['Dark Green Basic',1750,'M'],
+      ['Light Blue Basic',1750,'S'],
 
-      ['Dark Blue Basic',1750,'XS,S'],
+      ['Sky Blue Basic',1750,'L']
 
-      ['Sky Blue Basic',1750,'L'],
+    ]
+  },
 
-      ['Light Blue Basic',1750,'S,M'],
+  {
+    title:'V-Necks',
+    items:[
 
-      ['Brown Basic',1750,'XS,S,M,L'],
+      ['White V Long',2150,'XS,M'],
 
-      ['Rosewood Basic',1250,'S',false,1750]
+      ['White V Short',2000,'S']
 
     ]
   },
@@ -611,25 +522,21 @@ const collections = [
     title:'Other Tops',
     items:[
 
-      ['Cherry Top',2350,'XS,M,L',true],
+      ['Dotted Top',1850,'XXS,M'],
 
       ['Girly Top',2000,'XS,S,M,L'],
 
-      ['Stripe Tie Back Shirt',2500,'XXS,XS,S,M,L',false,2750],
+      ['White Tie Shirt',null,'XS'],
 
-      ['Blue V Short',1750,'DM for sizes',false,2000],
+      ['Stripe Tie Back Shirt',2750,'M'],
 
-      ['White V Long',1950,'XS',false,2150],
+      ['Lace Top',2550,'XS,M'],
 
-      ['Two Way Top',1650,'L',false,1950],
+      ['Bodysuit',2550,'XS,S,M'],
 
-      ['Dotted Top',1650,'XS,S,M',false,1850],
+      ['Two Way Top',1950,'L'],
 
-      ['Lace Top',2250,'XS,M',false,2550],
-
-      ['Tie Halter',2150,'XS,S,M,L',false,2450],
-
-      ['Bodysuit',2250,'XS,S,M,L',false,2550]
+      ['Tie Halter',2450,'XS,S,M,L']
 
     ]
   },
@@ -638,44 +545,31 @@ const collections = [
     title:'Dresses',
     items:[
 
-      ['Burgundy Long Dress',2650,'XS,S,M',true],
+      ['Black Short Dress',2580,'XS',true],
 
-      ['Brown Short Dress',2500,'XS,S,M,L',true,2580],
+      ['Brown Short Dress',2580,'S,M',true],
 
-      ['Black Short Dress',2500,'XS,S',true,2580],
+      ['Burgundy Long Dress',2650,'XS',true],
 
-      ['Blue Short Dress',2500,'DM for sizes',true,2580]
-
-    ]
-  },
-
-  {
-    title:'One Shoulder Tees',
-    items:[
-
-      ['Margarita Tee',2850,'Free Size'],
-
-      ['Black London Tee',2650,'Free Size',false,2850]
+      ['Black Long Dress',2650,'M,L',true]
 
     ]
   },
 
   {
-    title:'Pants',
+    title:'Linen Pants',
     items:[
 
       ['Black Linen Pant',2750,'Free Size'],
 
-      ['White Linen Pant',2750,'Free Size'],
-
-      ['White Crush Pant',2500,'M',true],
-
-      ['Brown Crush Pant',2500,'S,M',true]
+      ['White Linen Pant',2750,'Free Size']
 
     ]
   }
 
 ];
+
+/* PHOTO PLACEHOLDER ICON */
 
 const imageIcon = `
 <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -684,6 +578,8 @@ const imageIcon = `
   <path d="m3 17 5-5 4 4 3-3 6 6"/>
 </svg>`;
 
+/* DELIVERY TRUCK ICON */
+
 const truckIcon = `
 <svg viewBox="0 0 24 24" aria-hidden="true">
   <path d="M3 6h11v11H3zM14 10h4l3 4v3h-7z"/>
@@ -691,53 +587,21 @@ const truckIcon = `
   <circle cx="17.5" cy="18" r="2"/>
 </svg>`;
 
-const discountBanner = `
-
-<div class="sale-banner discount-banner">
-
-  <div class="sale-heading">
-    WEEKEND SALE
-  </div>
-
-  <div class="discount-amount">
-
-    <span class="save-word">
-      SAVE
-    </span>
-
-    <div class="discount-number">
-
-      <span class="up-to">
-        up to
-      </span>
-
-      <span class="percentage">
-        35%
-      </span>
-
-    </div>
-
-  </div>
-
-  <p class="selected-styles">
-    On selected styles
-  </p>
-
-  <p class="sale-validity">
-    Valid for December 5th &amp; 6th only
-  </p>
-
-</div>`;
+/* IMAGE FILENAMES */
 
 const slug = name =>
   name.toLowerCase()
   .replace(/[^a-z0-9]+/g,'-')
   .replace(/^-|-$/g,'');
 
+/* PRICE FORMAT */
+
 const money = n =>
   n === null
   ? 'DM for price'
   : 'Rs. ' + n.toLocaleString('en-US');
+
+/* SAFE TEXT */
 
 const safe = s =>
   String(s).replace(/[&<>"']/g,c=>({
@@ -748,17 +612,13 @@ const safe = s =>
     "'":'&#39;'
   }[c]));
 
+/* GENERATE CATALOGUE */
+
 const root = document.getElementById('catalogue');
 
 collections.forEach(collection=>{
 
   if(!collection.items.length) return;
-
-  // Second Weekend Sale banner after Basics.
-
-  if(collection.title === 'Other Tops'){
-    root.insertAdjacentHTML('beforeend',discountBanner);
-  }
 
   const section = document.createElement('section');
 
@@ -770,16 +630,13 @@ collections.forEach(collection=>{
   const grid = section.querySelector('.grid');
 
   collection.items.forEach(
-    ([name,price,sizes,free=false,original])=>{
+    ([name,price,sizes,free=false])=>{
 
       const product = document.createElement('article');
 
       product.className = 'product';
 
       const photoName = slug(name) + '.jpg';
-
-      const showOldPrice =
-        price !== null && original && original > price;
 
       product.innerHTML = `
 
@@ -794,11 +651,7 @@ collections.forEach(collection=>{
 
         <div class="price">
 
-          ${showOldPrice
-            ? `<span class="old">${money(original)}</span>`
-            : ''}
-
-          <strong class="${showOldPrice ? 'sale-price' : ''}">
+          <strong>
             ${money(price)}
           </strong>
 
